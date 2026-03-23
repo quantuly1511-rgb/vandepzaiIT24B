@@ -1,0 +1,16 @@
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.social span {
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.social span:hover {
+  text-decoration: underline;
+}

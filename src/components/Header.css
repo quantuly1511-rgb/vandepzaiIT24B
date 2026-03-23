@@ -1,0 +1,72 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffd700;
+  padding: 15px 30px;
+}
+
+.logo a {
+  font-size: 22px;
+  font-weight: bold;
+  color: black;
+  text-decoration: none;
+}
+
+.search {
+  padding: 8px;
+  width: 250px;
+  border-radius: 5px;
+  border: none;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffd700;
+  padding: 15px 30px;
+}
+
+.logo a {
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: none;
+  color: black;
+}
+
+/* 🔥 giữa */
+.header-center {
+  display: flex;
+  gap: 10px;
+}
+
+.header-center input {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  width: 250px;
+}
+
+.header-center select {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* menu */
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+}
